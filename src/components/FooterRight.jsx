@@ -15,6 +15,11 @@ function FooterRight({ likes, comments, saves, shares, profilePic }) {
     }, 3000); // Change the delay time (in milliseconds) as needed
   };
 
+  const handleProfileImageError = (event) => {
+    event.currentTarget.onerror = null;
+    event.currentTarget.src = '/avatars/default.svg';
+  };
+
   // Function to convert likes count to a number
   const parseLikesCount = (count) => {
     if (typeof count === 'string') {
@@ -41,10 +46,12 @@ function FooterRight({ likes, comments, saves, shares, profilePic }) {
   return (
     <div className="footer-right">
       <div className="sidebar-icon">
-        {profilePic ? (
-          // Displaying the user profile picture
-          <img src={profilePic} className='userprofile' alt='Profile' style={{ width: '45px', height: '45px', color: '#616161' }} />
-        ) : null}
+        <img
+          src={profilePic || '/avatars/default.svg'}
+          className="userprofile"
+          alt="Profile"
+          onError={handleProfileImageError}
+        />
         {/* The user add icon */}
         <FontAwesomeIcon icon={userAddIcon} className='useradd' style={{ width: '15px', height: '15px', color: '#FF0000' }} onClick={handleUserAddClick}/>
       </div>

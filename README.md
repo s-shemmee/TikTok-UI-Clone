@@ -35,6 +35,7 @@ A live demo of the TikTok UI Clone is available at [LINK TO LIVE DEMO](https://t
 
 # Credits
 The TikTok UI Clone was created by [s-shemmee](https://github.com/s-shemmee).
+Bundled demo profile avatars are from [Random User Generator](https://randomuser.me/).
 
 # License
 This project is licensed under the MIT license.

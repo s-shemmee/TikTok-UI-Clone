@@ -15,6 +15,9 @@
 }
 
 .sidebar-icon .userprofile {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
   border-radius: 50%;
   border: #fff 2px solid;
   background-color: #fff;
