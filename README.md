@@ -13,6 +13,8 @@ The TikTok UI Clone is a web application developed to replicate the user interfa
 
 # Technologies & Tools Used
 - React.js
+- Vite
+- Vitest
 - CSS
 - JSX
 - VS Code
@@ -25,6 +27,8 @@ To use this TikTok UI Clone, follow these steps:
 - Run `npm install` to install the necessary dependencies.
 - Run `npm start` to start the development server.
 - Open your browser and navigate to `http://localhost:3000` to access the app.
+- Run `npm run build` to create a production build.
+- Run `npm test` to run available tests (none are currently defined).
 
 # Demo
 A live demo of the TikTok UI Clone is available at [LINK TO LIVE DEMO](https://tik-tok-ui-clone-shemmee.vercel.app).
